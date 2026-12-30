@@ -1,0 +1,10 @@
+{
+  "ota_enabled": true,
+  "ota_latest_version": "1.5.2",
+  "ota_bundle_url": "https://raw.githubusercontent.com/milind01sahajanand/Capacitor-R-D-/main/releases/1.5.2/web-bundle.zip",
+  "ota_bundle_checksum": "14ee2a608a3e3e71e4bab7eb83df011bd89ce63945354bd84fed1b7454c76af8",
+  "ota_min_native_version": "1.0",
+  "ota_force_update": true,
+  "ota_rollout_percentage": 100,
+  "ota_update_message": "Version 1.5.2 is available."
+}
