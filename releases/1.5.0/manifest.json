@@ -1,0 +1,18 @@
+{
+  "version": "1.5.0",
+  "bundleSha256": "fc03d9e81063d17f1be8a24138b7f8050f1ca3a65a0bcb3cd1a72f9e8fba7bea",
+  "size": 77013,
+  "minNativeVersion": "1.0",
+  "createdAt": "2026-12-30T12:49:00.880Z",
+  "files": {
+    "assets/Chat-B_jRA1dT.js": "4164f9316d45bd6059ca211d3b8fa2ff3d7d9c1b2c1247f37a768b621552148e",
+    "assets/Chats-DTvLI3tb.js": "9ef48d152e6cf3f0695fe8378837c358da8c7e799367bc8452948a9e25a0931c",
+    "assets/OtaScreen-JF0kc5_w.js": "9060dd0d8e577c0154edbbae27fc09f3b2fdde4bf9d9616f42504c84a03fcc9d",
+    "assets/Plugins-LQx-LAqW.js": "7587e4b62928a643347254b8065d0832c48847e81be74f20194ac90e24ff23f0",
+    "assets/chats-Bodz4zu8.js": "4ce40ab87dd71d694bb687b0ea84b93f4f646088c4b333d17d63311531c621f5",
+    "assets/index-BGBTKMfF.css": "2ff7e6ba58cb6e02f9ff95c58eafff5673b7dbb8f513ac0ed45cfe5e57b1763e",
+    "assets/index-BYi9VTxx.js": "53ae9579a06d07be4ff74bf0dbaa19b27562064cb8055ecaf4baac3bd24ef6d1",
+    "index.html": "21b5dd2ea51ebbb27bc90477f48c490a0fc79325ca9945ad03e33f032c87c769",
+    "version.json": "49d44fd5722e7de2a348cdf9fa6bb90e288dadb417b70a56b411a241ac6ae006"
+  }
+}
